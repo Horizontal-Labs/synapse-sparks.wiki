@@ -4,7 +4,7 @@
 
 ---
 
-## 🔹 Prompts
+##  Prompts
 ### Zero-shot
 
 Instruction: Given a claim and evidence, determine if the evidence supports or refutes the claim.
@@ -21,7 +21,7 @@ This boosted performance in Hugging Face models.
 
 ---
 
-## 📂 Related Files
+##  Related Files
 - [StanceClassification_OpenAI.ipynb](../blob/main/StanceClassification_OpenAI.ipynb)  
 - [stance_classification_tinyllama.ipynb](../blob/main/stance_classification_tinyllama.ipynb)  
 
