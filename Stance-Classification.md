@@ -23,6 +23,8 @@ This boosted performance in Hugging Face models.
 
 ##  Related Files
 - [StanceClassification_OpenAI.ipynb](../blob/main/StanceClassification_OpenAI.ipynb)  
-- [stance_classification_tinyllama.ipynb](../blob/main/stance_classification_tinyllama.ipynb)  
+- [stance_classification_tinyllama.ipynb](../blob/main/stance_classification_tinyllama.ipynb)   
+- [stance_classification_mistral.ipynb](../blob/main/llm_mistral.ipynb)  
+- [stance_classification_deepseek.ipynb](../blob/main/llm_deepseek.ipynb)  
 
 
