@@ -1,7 +1,5 @@
 Welcome to the synapse-sparks wiki!
 
-
-# synapse-sparks⚡
 *This repo hosts LLM prompt experiments.*
 
 ## Results at a glance
@@ -82,7 +80,7 @@ Evidence: {{premise}}
 Stance:
 ```
 ---
- 🧠 Premise–Claim Linking 
+ Premise–Claim Linking 
 ---
 Handles **LLM-powered premise–claim linking** using OpenAI and Pydantic.
 
