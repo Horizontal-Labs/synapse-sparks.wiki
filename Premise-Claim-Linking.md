@@ -4,14 +4,14 @@
 
 ---
 
-## 🔹 Method
+##  Method
 - Uses **OpenAI GPT models** with structured prompts.  
 - **Pydantic** validation ensures clean JSON.  
 - Handles unmatched premises gracefully.  
 
 ---
 
-## 🔹 Example Output (`output.json`)
+##  Example Output (`output.json`)
 ```json
 {
   "linked_premises": [
